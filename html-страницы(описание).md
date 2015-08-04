@@ -150,4 +150,26 @@
 ![](http://5.6.firepic.org/5/images/2015-08/04/02wcx5njo6si.jpg)
 ***
 
- 
+**Список СТО**
+***
+
+![](http://5.6.firepic.org/5/images/2015-08/04/lvuje5z4v5t5.jpg)
+***
+
+**Главная страница Guest**
+***
+
+![](http://5.6.firepic.org/5/images/2015-08/04/tkpilqk9un2k.jpg)
+***
+
+**Оформление заявки**
+***
+
+![](http://5.6.firepic.org/5/images/2015-08/04/nwojxh8hglf3.jpg)
+***
+
+**Список СТО**
+***
+
+![](http://5.6.firepic.org/5/images/2015-08/04/qdx4vwjhrz4m.jpg)
+***
