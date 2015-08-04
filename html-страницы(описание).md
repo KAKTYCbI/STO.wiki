@@ -141,7 +141,7 @@
 **Написание отзыва**
 ***
 
-![](http://6.firepic.org/?v=5.2015-08-04_8rqmjqyamew9.jpg)
+![](http://5.6.firepic.org/5/images/2015-08/04/06v32tla1w8k.jpg)
 ***
 
 **История заявок**
