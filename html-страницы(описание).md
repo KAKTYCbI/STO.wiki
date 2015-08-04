@@ -120,6 +120,34 @@
 ![](http://6.6.firepic.org/6/images/2015-08/04/m1rsqw0373by.jpg)
 ***
 
-**
+**Главная страница  зарегистрированного клиента**
+***
+
+![](http://5.6.firepic.org/5/images/2015-08/04/ofzmydkn20aw.jpg) 
+***
+
+**Оформление заявки**
+***
+
+![](http://5.6.firepic.org/5/images/2015-08/04/nwojxh8hglf3.jpg)
+***
+
+**Уведомление клиента**
+***
+
+![](http://5.6.firepic.org/5/images/2015-08/04/iwn8q7cgz2ao.jpg)
+***
+
+**Написание отзыва**
+***
+
+![](http://6.firepic.org/?v=5.2015-08-04_8rqmjqyamew9.jpg)
+***
+
+**История заявок**
+***
+
+![](http://5.6.firepic.org/5/images/2015-08/04/02wcx5njo6si.jpg)
+***
 
  
